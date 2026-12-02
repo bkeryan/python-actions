@@ -207,7 +207,7 @@ jobs:
   
   test_check_project_version:
     name: Test check-project-version
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Check out repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -243,7 +243,7 @@ jobs:
 
   test_update_project_version:
     name: Test update-project-version
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Check out repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -292,7 +292,7 @@ jobs:
 
   test_check_project_links:
     name: Test check-project-links
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Check out repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -543,7 +543,7 @@ jobs:
   # https://github.com/orgs/community/discussions/26822 for more info.
   test_results:
     name: Test Results
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs: [
       test_setup_python, 
       test_setup_python_default_python_version, 
