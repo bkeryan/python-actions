@@ -12,7 +12,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        os: [windows-latest, ubuntu-latest, macos-latest]
+        os: [windows-2022, ubuntu-24.04, macos-26]
         python-version: ['3.10', 3.11, 3.12, 3.13, 3.13t, 3.14, 3.14t, 3.15, 3.15t, pypy3.12]
     steps:
       - name: Check out repo
@@ -75,7 +75,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        os: [windows-latest, ubuntu-latest, macos-latest]
+        os: [windows-2022, ubuntu-24.04, macos-26]
     steps:
       - name: Check out repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -112,7 +112,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        os: [windows-latest, ubuntu-latest, macos-latest]
+        os: [windows-2022, ubuntu-24.04, macos-26]
         python-version: ['3.10', 3.11, 3.12, 3.13, 3.14, 3.14t, 3.15, 3.15t, pypy3.12]
     steps:
       - name: Check out repo
@@ -141,7 +141,7 @@ jobs:
     needs: test_setup_poetry
     strategy:
       matrix:
-        os: [windows-latest, ubuntu-latest, macos-latest]
+        os: [windows-2022, ubuntu-24.04, macos-26]
         python-version: [3.13]
     steps:
       - name: Check out repo
@@ -175,7 +175,7 @@ jobs:
     needs: test_setup_poetry
     strategy:
       matrix:
-        os: [windows-latest, ubuntu-latest, macos-latest]
+        os: [windows-2022, ubuntu-24.04, macos-26]
         python-version: [3.13]
     steps:
       - name: Check out repo
@@ -207,7 +207,7 @@ jobs:
   
   test_check_project_version:
     name: Test check-project-version
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Check out repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -243,7 +243,7 @@ jobs:
 
   test_update_project_version:
     name: Test update-project-version
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Check out repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -292,7 +292,7 @@ jobs:
 
   test_check_project_links:
     name: Test check-project-links
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - name: Check out repo
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -353,7 +353,7 @@ jobs:
     strategy:
       fail-fast: false # If there are failures, sometimes it is instructive to see which combinations passed
       matrix:
-        os: [windows-latest, ubuntu-latest, macos-latest]
+        os: [windows-2022, ubuntu-24.04, macos-26]
         python-version: ['3.10', 3.11, 3.12, 3.13, 3.14, 3.14t, 3.15, 3.15t, pypy3.12]
     steps:
       - name: Check out repo
@@ -458,7 +458,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        os: [windows-latest, ubuntu-latest, macos-latest]
+        os: [windows-2022, ubuntu-24.04, macos-26]
         python-version: [3.13]
     steps:
       - name: Check out repo
@@ -518,7 +518,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     strategy:
       matrix:
-        os: [windows-latest, ubuntu-latest, macos-latest]
+        os: [windows-2022, ubuntu-24.04, macos-26]
         python-version: [3.13]
     steps:
       - name: Check out repo
@@ -543,7 +543,7 @@ jobs:
   # https://github.com/orgs/community/discussions/26822 for more info.
   test_results:
     name: Test Results
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     needs: [
       test_setup_python, 
       test_setup_python_default_python_version, 
